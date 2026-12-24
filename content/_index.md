@@ -4,7 +4,7 @@ title: Atem Aguer
 
 <!-- <img src="./banner.svg" width="701" height="183"> -->
 
-Hi! I'm Atem Aguer. I'm currently pursuing a master's degree at Stanford, where I also earned my BS in Computer Science. My studies have focused on AI and computer systems.
+Hi! I'm Atem Aguer. I'm currently pursuing a master's degree at Stanford, where I also earned my BS in Computer Science.
 
 I have broad interests spanning technology, startups, and AI. My technical work focuses on reinforcement learning, systems for machine learning, and multi-agent systems, with a particular emphasis on coding agents.
 
